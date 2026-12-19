@@ -26,13 +26,13 @@
  <button class="suggestion" data-prompt="Give me a practical plan to learn a new skill in 30 days."><b>⌁ Make a plan</b><span>Turn a goal into clear steps</span></button>
  <button class="suggestion" data-prompt="Help me understand this problem step by step: "><b>◎ Solve a problem</b><span>Work through a question</span></button>
  </div></div><div class="messages" id="messages"></div><div id="notice"></div></section>
- <div class="composer-wrap"><div class="composer"><textarea id="prompt" rows="2" placeholder="Message Maktab AI…"></textarea><div class="composer-bottom"><div class="controls"><select id="provider" aria-label="AI provider"><option value="gemini">Google Gemini</option><option value="openai">OpenAI ChatGPT</option><option value="anthropic">Anthropic Claude</option></select><select id="model" aria-label="Model"><option value="gemini-2.5-flash">Gemini 2.5 Flash</option></select></div><button class="send" id="send" title="Send message">↑</button></div></div><div class="hint">AI can make mistakes. Check important information. &nbsp;·&nbsp; Enter to send, Shift + Enter for a new line.</div></div>
+ <div class="composer-wrap"><div class="composer"><textarea id="prompt" rows="2" placeholder="Message Maktab AI…"></textarea><div class="composer-bottom"><div class="controls"><select id="provider" aria-label="AI provider"><option value="gemini">Google Gemini</option><option value="openai">OpenAI ChatGPT</option><option value="anthropic">Anthropic Claude</option></select><select id="model" aria-label="Model"><option value="gemini-3.5-flash-lite">Gemini 2.5 Flash</option></select></div><button class="send" id="send" title="Send message">↑</button></div></div><div class="hint">AI can make mistakes. Check important information. &nbsp;·&nbsp; Enter to send, Shift + Enter for a new line.</div></div>
 </main>
 </div>
 <script>
 const $=s=>document.querySelector(s);
 const providers={
- gemini:[["gemini-2.5-flash","Gemini 2.5 Flash"]],
+ gemini:[["gemini-3.5-flash-lite","Gemini 2.5 Flash"]],
  openai:[["gpt-4.1-mini","GPT-4.1 mini"],["gpt-4o-mini","GPT-4o mini"]],
  anthropic:[["claude-3-5-haiku-latest","Claude 3.5 Haiku"],["claude-3-7-sonnet-latest","Claude 3.7 Sonnet"]]
 };
