@@ -20,7 +20,7 @@ export default async function handler(req, res) {
     if (provider === "gemini") {
       if (!process.env.GEMINI_API_KEY) return send(res, 503, { error: "Gemini is not connected. Add GEMINI_API_KEY in Vercel Environment Variables." });
       const contents = clean.map(m => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
-      url = "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model || "gemini-2.5-flash") + ":generateContent?key=" + encodeURIComponent(process.env.GEMINI_API_KEY);
+      url = "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model || "gemini-3.5-flash-lite") + ":generateContent?key=" + encodeURIComponent(process.env.GEMINI_API_KEY);
       headers = { "Content-Type": "application/json" };
       payload = { contents, generationConfig: { temperature: 0.7, maxOutputTokens: 2048 } };
     } else if (provider === "openai") {
